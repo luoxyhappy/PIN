@@ -4,6 +4,10 @@
 
 > 每一次出发，都值得被铭记
 
+<p align="center">
+  <img src="https://img.shields.io/badge/状态-持续更新中-brightgreen" alt="持续更新中"/>
+</p>
+
 ---
 
 ## 🌍 这是什么？

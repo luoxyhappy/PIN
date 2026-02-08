@@ -4,6 +4,10 @@ English | [中文](./README.md)
 
 > Every journey deserves to be remembered
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Work%20in%20Progress-brightgreen" alt="Work in Progress"/>
+</p>
+
 ---
 
 ## 🌍 What is this?
